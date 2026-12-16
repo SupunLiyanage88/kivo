@@ -1,0 +1,123 @@
+@import 'tailwindcss';
+
+/* Kivo design tokens. Dark is the default. Light and system are explicit. */
+:root,
+[data-theme='dark'] {
+  color-scheme: dark;
+  --canvas: #111214;
+  --sidebar: #16171a;
+  --surface: #202226;
+  --surface-2: #1a1b1f;
+  --selected: #26334a;
+  --separator: #34363c;
+  --text: #f2f3f5;
+  --text-secondary: #afb4bf;
+  --link: #96bcff;
+  --focus: #96bcff;
+  --primary: #2456c5;
+  --primary-hover: #1d48aa;
+  --primary-text: #ffffff;
+  --danger: #ff9999;
+  --danger-bg: #3a1d1d;
+  --success: #82d8ae;
+  --hover: rgba(255, 255, 255, 0.06);
+  --overlay: rgba(0, 0, 0, 0.6);
+  --input-bg: #16171a;
+  --accent-blue: #96bcff;
+  --accent-teal: #5eead4;
+  --accent-violet: #c4b5fd;
+  --shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+
+[data-theme='light'] {
+  color-scheme: light;
+  --canvas: #ffffff;
+  --sidebar: #f5f6f8;
+  --surface: #ffffff;
+  --surface-2: #f0f2f5;
+  --selected: #e4edff;
+  --separator: #d8dce3;
+  --text: #191b20;
+  --text-secondary: #505967;
+  --link: #1d4ed8;
+  --focus: #1d4ed8;
+  --primary: #2456c5;
+  --primary-hover: #1d48aa;
+  --primary-text: #ffffff;
+  --danger: #b42318;
+  --danger-bg: #fdecea;
+  --success: #176a42;
+  --hover: rgba(0, 0, 0, 0.05);
+  --overlay: rgba(16, 18, 22, 0.45);
+  --input-bg: #ffffff;
+  --accent-blue: #1d4ed8;
+  --accent-teal: #0f766e;
+  --accent-violet: #6d28d9;
+  --shadow: 0 12px 32px rgba(16, 18, 22, 0.18);
+}
+
+[data-theme='system'] {
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+  [data-theme='system'] {
+    color-scheme: light;
+    --canvas: #ffffff;
+    --sidebar: #f5f6f8;
+    --surface: #ffffff;
+    --surface-2: #f0f2f5;
+    --selected: #e4edff;
+    --separator: #d8dce3;
+    --text: #191b20;
+    --text-secondary: #505967;
+    --link: #1d4ed8;
+    --focus: #1d4ed8;
+    --danger: #b42318;
+    --danger-bg: #fdecea;
+    --success: #176a42;
+    --hover: rgba(0, 0, 0, 0.05);
+    --overlay: rgba(16, 18, 22, 0.45);
+    --input-bg: #ffffff;
+    --accent-blue: #1d4ed8;
+    --accent-teal: #0f766e;
+    --accent-violet: #6d28d9;
+    --shadow: 0 12px 32px rgba(16, 18, 22, 0.18);
+  }
+}
+
+[data-accent='blue'] {
+  --link: var(--accent-blue);
+  --focus: var(--accent-blue);
+}
+[data-accent='teal'] {
+  --link: var(--accent-teal);
+  --focus: var(--accent-teal);
+}
+[data-accent='violet'] {
+  --link: var(--accent-violet);
+  --focus: var(--accent-violet);
+}
+
+:root {
+  --font-sans:
+    'Segoe UI Variable', 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono: 'Cascadia Mono', Consolas, ui-monospace, 'Courier New', monospace;
+  --text-base: 14px;
+  --leading-base: 21px;
+  --text-secondary-size: 13px;
+  --leading-secondary: 18px;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --radius-control: 6px;
+  --radius-dialog: 10px;
+  --toolbar-height: 44px;
+  --status-height: 24px;
+  --row-height: 34px;
+  --motion-hover: 120ms;
+  --motion-pane: 160ms;
+}
